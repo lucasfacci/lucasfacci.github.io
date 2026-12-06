@@ -2,6 +2,7 @@
 layout: content
 title: Projects
 id: projects
+permalink: /projects/
 ---
 
 <ul class="list-group list-group-flush" role="list">
