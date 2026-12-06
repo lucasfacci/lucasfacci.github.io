@@ -11,7 +11,7 @@ permalink: /projects/
         <div>
             <h2 class="h5 mb-1">Basil</h2>
             <p class="mb-1">Basil helps restaurants streamline kitchen operations with smart food labeling, expiration date tracking, and inventory management to improve food safety, reduce waste, and simplify everyday workflows.</p>
-            <a href="https://mybasil.ie">mybasil.ie</a>
+            <a href="https://mybasil.ie" target="_blank" rel="noopener">mybasil.ie</a>
         </div>
     </li>
 </ul>
