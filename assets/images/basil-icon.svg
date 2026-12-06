@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="leafGradIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3d8b5e"/>
+      <stop offset="100%" stop-color="#1a3a2a"/>
+    </linearGradient>
+    <linearGradient id="shadeIcon" x1="0%" y1="0%" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#2d6a47" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1a3a2a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circle -->
+  <circle cx="40" cy="40" r="40" fill="#1a3a2a"/>
+
+  <!-- Leaf body -->
+  <path d="M40 66 C40 66 20 54 20 36 C20 24 29 15 40 15 C51 15 60 24 60 36 C60 54 40 66 40 66Z" fill="url(#leafGradIcon)"/>
+
+  <!-- Left shade -->
+  <path d="M40 66 C40 66 20 54 20 36 C20 24 29 15 40 15" fill="url(#shadeIcon)"/>
+
+  <!-- Center vein -->
+  <path d="M40 18 L40 64" stroke="rgba(168,213,176,0.38)" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Left veins -->
+  <path d="M40 30 C34 36 26 38 23 44" stroke="rgba(168,213,176,0.28)" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M40 42 C33 46 25 47 22 52" stroke="rgba(168,213,176,0.2)" stroke-width="1" fill="none" stroke-linecap="round"/>
+
+  <!-- Right veins -->
+  <path d="M40 30 C46 36 54 38 57 44" stroke="rgba(168,213,176,0.22)" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M40 42 C47 46 55 47 58 52" stroke="rgba(168,213,176,0.16)" stroke-width="1" fill="none" stroke-linecap="round"/>
+
+  <!-- Stem -->
+  <path d="M40 66 L40 73" stroke="#a8d5b0" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
